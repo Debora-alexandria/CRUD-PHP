@@ -1,0 +1,150 @@
+:root {
+  --rosa-claro: #fde4ec;
+  --rosa-medio: #f8bbd0;
+  --rosa-escuro: #ad1457;
+  --rosa-botao: #ec407a;
+  --rosa-hover: #d81b60;
+  --rosa-sombra: rgba(236, 64, 122, 0.35);
+  --texto: #4a4a4a;
+  --branco: #ffffff;
+  --cinza-fundo: #fff9fb;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, var(--rosa-claro), #ffe3f0);
+  color: var(--texto);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+}
+
+.container,
+form {
+  background-color: var(--branco);
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 6px 25px var(--rosa-sombra);
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+h1 {
+  color: var(--rosa-escuro);
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+}
+
+label {
+  display: block;
+  text-align: left;
+  margin: 0.8rem 0 0.4rem;
+  font-weight: 500;
+  color: var(--rosa-escuro);
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1.5px solid var(--rosa-medio);
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--rosa-escuro);
+  box-shadow: 0 0 6px rgba(173, 20, 87, 0.4);
+}
+
+button,
+.back {
+  background-color: var(--rosa-botao);
+  color: var(--branco);
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 0.5rem;
+  transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+button:hover,
+.back:hover {
+  background-color: var(--rosa-hover);
+  box-shadow: 0 0 8px rgba(216, 27, 96, 0.4);
+}
+
+a {
+  color: var(--rosa-escuro);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a:hover {
+  color: var(--rosa-hover);
+  text-decoration: underline;
+}
+
+.error {
+  color: var(--rosa-escuro);
+  background-color: var(--rosa-medio);
+  padding: 0.7rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+footer {
+  margin-top: auto;
+  padding: 1rem 0;
+  text-align: center;
+  color: var(--rosa-escuro);
+  font-size: 0.9rem;
+  width: 100%;
+  max-width: 420px;
+}
+
+.painel {
+  background: linear-gradient(135deg, var(--rosa-claro), #ffe3f0);
+  justify-content: center;
+}
+
+.painel-content {
+  background-color: var(--branco);
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 6px 25px var(--rosa-sombra);
+  max-width: 420px;
+  text-align: center;
+  color: var(--rosa-escuro);
+  font-size: 1.2rem;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 1.5rem 0.8rem;
+  }
+
+  .container,
+  form,
+  .painel-content {
+    padding: 1.5rem;
+  }
+}
