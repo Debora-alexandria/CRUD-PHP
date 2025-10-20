@@ -1,0 +1,1 @@
+Sistema crud: Um sistema simples, seguro e responsivo de autenticação de usuários com login, painel administrativo, cadastro (implícito), edição e exclusão de usuários. Desenvolvido em PHP puro com MySQL.
